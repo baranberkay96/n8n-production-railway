@@ -1,10 +1,10 @@
-# n8n 2 Production Stack (Queue Mode, Workers, Python) — Railway template spec
+# n8n Production Stack (Queue Mode, Workers, Python) — Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **n8n 2 Production Stack (Queue Mode, Workers, Python)** (`2` = n8n major version; pinned release `2.45.7`) |
+| Name | **n8n Production Stack (Queue Mode, Workers, Python)** (`2` = n8n major version; pinned release `2.45.7`) |
 | Description | Scalable n8n with workers, webhook processors, Python Code and backups. (71 chars) |
 | Category | Automation |
 | Tags | n8n, automation, workflow-automation, queue-mode, workers, python, backups, production |

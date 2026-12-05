@@ -1,5 +1,5 @@
 {
-  "name": "n8n 2 Production Stack (Queue Mode, Workers, Python)",
+  "name": "n8n Production Stack (Queue Mode, Workers, Python)",
   "description": "Scalable n8n with workers, webhook processors, Python Code and backups.",
   "category": "Automation",
   "tags": [
@@ -1064,5 +1064,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "n8n 2 Production Stack (Queue Mode, Workers, Python)"
 }
